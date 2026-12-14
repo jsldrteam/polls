@@ -18,7 +18,7 @@ end_date: 2026-12-17T16:00:00
 
 # Poll: Update stUSDS-BEAM Parameters - December 14, 2026
 
-The Core Facilitators have placed a Governance Poll into the voting system on behalf of $poll_source. This Governance [Poll](https://sky-atlas.io/#416c18a1-f11a-4158-b00f-29f8822ca170) will be active for three days beginning on Monday, December 14 at 16:00 UTC.
+The Core Facilitators have placed a Governance Poll into the voting system on behalf of [Soter Labs acting as Core GovOps](https://forum.skyeco.com/t/stusds-beam-rate-setter-configuration/27161/102). This Governance [Poll](https://sky-atlas.io/#416c18a1-f11a-4158-b00f-29f8822ca170) will be active for three days beginning on Monday, December 14 at 16:00 UTC.
 
 **This is a binary vote.**
 
