@@ -27,7 +27,7 @@ end_date: 2026-12-31T16:00:00
 
 # Atlas Edit Weekly Cycle Proposal - December 28, 2026 (2 of 3) - Return SubProxy Funds Of Keel, Core Council Executor Agent 1, Amatsu And Ozone To The Surplus Buffer
 
-The Core Facilitators have placed an [Atlas Edit Weekly Cycle Proposal](https://sky-atlas.io/#14e99d92-71fc-44d9-9dbf-933bce2e1b32) into the [voting system](https://vote.sky.money/polling) [on behalf of Ranked Delegate $Delegate_Name]($link). This Governance Poll will be active for three days beginning on Monday, December 28 at 16:00 UTC.
+The Core Facilitators have placed an [Atlas Edit Weekly Cycle Proposal](https://sky-atlas.io/#14e99d92-71fc-44d9-9dbf-933bce2e1b32) into the [voting system](https://vote.sky.money/polling) [on behalf of Ranked Delegate Bonapublica](https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-28/28632/2). This Governance Poll will be active for three days beginning on Monday, December 28 at 16:00 UTC.
 
 **This is a binary vote.**
 
